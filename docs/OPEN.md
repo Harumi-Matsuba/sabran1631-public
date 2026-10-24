@@ -14,10 +14,9 @@
 ## 直したことで崩れた所（AI 2つの判定が一致して直した箇所）
 r7（直した所の2択での再判定）で、compagnons・deux・dedit などは直す前に戻った。2択でも2つのモデルが直した後を選び、崩れたまま残っている所：
 - f. 46v c100_32：ie les excite → ieleseecite（x→pl）
-- f. 66r c139_23c：secre[t] → secee（z→lh）
 - f. 57r c121_24：capitan del… → capitanuel…（nj→n ほか）
 
-どれを戻すべきかは、人の確認か、別の方法での判定が要ります（`corrections/`）。
+どれを戻すべきかは、人の確認か、別の方法での判定が要ります（`corrections/`）。f. 66r c139_23c（secre[t] → secee、z→lh）は、台帳の管理者が画像で z と確かめたので、2026-10-25 に z に戻しました。
 
 ## 語にならない並び
 - f. 50v：17〜23・25・26・29・30・32行の多く（例 aeed eteeittete、giuuerietmiielicuiemait）。独立の2回目とは記号の 91.8〜92.2% が一致します。書き起こしの誤りのほかに、鍵にない値、写しの誤り、この葉での別の値が考えられます（推定）。

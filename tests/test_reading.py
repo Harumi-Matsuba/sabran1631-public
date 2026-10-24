@@ -31,9 +31,9 @@ class TestReading(unittest.TestCase):
     def test_second_reading(self):
         out = run('src/compare.py', 'data/key.tsv', 'data/transcription.tsv',
                   'second/codex_pass1.txt', 'second/codex_pass2.txt', 'second/codex_pass3.txt')
+        self.assertIn('same name 822 (92.3%)', out)
         self.assertIn('same name 823 (92.4%)', out)
-        self.assertIn('same name 824 (92.5%)', out)
-        self.assertIn('same name 826 (92.7%)', out)
+        self.assertIn('same name 825 (92.6%)', out)
 
     def test_calibration(self):
         out = run('src/calib.py', 'data/key.tsv', 'calib/lasry_plain.tsv', 'calib/transcription_f79.tsv')
