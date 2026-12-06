@@ -11,6 +11,15 @@
 | 33 | f. 54r "le passage ⟨27 34 26 33⟩" (the plain-text "sans .33." is not transcribed) | a name or place; conjecture |
 | 20 | f. 46v "(en)(de)fiance ⟨20⟩ e" | unknown |
 
+### Compared with George Lasry's full reading (Cyphersolver pull request #84, merged 22 Oct 2026; compared 6 Dec 2026)
+Lasry read fr. 4134 ff. 46v–73v and fr. 4135 in full with the same key (`targets/sabran1633/lasry2022/` in the Cyphersolver repository). Against his reading:
+- **35 = Gênes.** His key has 35 = *Genes*. Our three places read "amenes a ⟨35⟩, la ⟨3i⟩ secre[t]" and "trou[pes] pres de ⟨35⟩", as his "amenes a genes, l'afaire secret" and "trovpes pres de genes". Our conjecture "a name or title" was wrong.
+- **3i = l'affaire.** At both places on f. 66r his reading has "l'afaire" ("l'afaire de savone dov…", "l'afaire secret"). Our conjecture "citadelle" was wrong.
+- **12**: his reading has the tentative [Agent?] ("J'ay respondu a [Agent?] de [France?]…", f. 54), which agrees with our "a name code" but is not settled there either.
+- **20** (f. 46v): at this place his reading has "en defiance de evx". We have not checked sign by sign which part ⟨20⟩ stands for.
+- **33**: he does not settle it either. He notes that an interlinear sign on f. 54 "may read 'a 33'".
+- Letters: of the 887 letters in his cipher passages (bold) on the nine leaves, 695 fall in common runs of four or more letters with our decoded text (78.4%; f. 46v 90.0%, f. 50v 60.7%, f. 54 70.6%, f. 57 77.2%, f. 57v 85.9%, f. 66 88.2%, f. 66v 98.3%, f. 69v 85.9%, f. 73v 100%). This is a rough measure (no sign-by-sign alignment). His reading is complete and should be preferred; ours remains a separate partial reading.
+
 ## Readings made worse by corrections (where two AI checkers agreed)
 The two-way re-judging (r7) restored compagnons, deux, dedit and others. Where both models again chose the corrected name, worse readings remain:
 - f. 46v c100_32: ie les excite → ieleseecite (x→pl)

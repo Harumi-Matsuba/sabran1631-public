@@ -11,6 +11,15 @@
 | 33 | f. 54r「le passage ⟨27 34 26 33⟩」（平文の「sans .33.」は書き起こしに含めていない） | 人名か地名。推定 |
 | 20 | f. 46v「(en)(de)fiance ⟨20⟩ e」 | 不明 |
 
+### George Lasry 氏の全文の読み（Cyphersolver の pull request #84、2026年10月22日 merge）との照合（2026年12月6日）
+Lasry 氏は同じ鍵で fr. 4134 ff. 46v–73v と fr. 4135 を全文読んだ（Cyphersolver のリポジトリの `targets/sabran1633/lasry2022/`）。照らした結果：
+- **35＝Gênes（ジェノヴァ）**。氏の鍵の 35 は *Genes*。こちらの「amenes a ⟨35⟩, la ⟨3i⟩ secre[t]」「trou[pes] pres de ⟨35⟩」は、氏の「amenes a genes, l'afaire secret」「trovpes pres de genes」に当たる。こちらの推定「人名か称号」は外れ。
+- **3i＝l'affaire**。f. 66r の2か所とも、氏の読みは「l'afaire」（「l'afaire de savone dov…」「l'afaire secret」）。こちらの推定「citadelle」は外れ。
+- **12**：氏の読みは仮に [Agent?]（f. 54「J'ay respondu a [Agent?] de [France?]…」）。こちらの「人名の符号」と合うが、氏の側でも確定していない。
+- **20**（f. 46v）：この箇所の氏の読みは「en defiance de evx」。⟨20⟩ がどの部分に当たるかは、記号ごとには確かめていない。
+- **33**：氏も決めていない（f. 54 の行間の記号が「a 33 とも読める」との注）。
+- 文字：9葉の氏の暗号部分（太字）887字のうち、こちらの解読文と4字以上続けて一致するのは 695字（78.4%。f. 46v 90.0%、f. 50v 60.7%、f. 54 70.6%、f. 57 77.2%、f. 57v 85.9%、f. 66 88.2%、f. 66v 98.3%、f. 69v 85.9%、f. 73v 100%）。記号ごとに並べていない粗い測り方。氏の読みは全文で、そちらを優先すべき。こちらの読みは別の部分的な読みとして残す。
+
 ## 直したことで崩れた所（AI 2つの判定が一致して直した箇所）
 r7（直した所の2択での再判定）で、compagnons・deux・dedit などは直す前に戻った。2択でも2つのモデルが直した後を選び、崩れたまま残っている所：
 - f. 46v c100_32：ie les excite → ieleseecite（x→pl）
